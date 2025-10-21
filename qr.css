@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'inter',sans-serif;
+}
+
+.app-container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.border{
+    border-radius: 10px;
+    text-align: center;
+}
+
+.app-container h1{
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-bottom: 1.5rem;
+    color:rgb(3, 60, 146) ;
+    padding: 10px 20px;
+    text-decoration: underline;
+}
+
+.qr-code-image{
+    padding: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.575);
+    margin-bottom: 2rem;
+}
+
+.loading{
+    margin-bottom:1rem;
+}
+
+.input-label{
+    display: block;
+    margin-bottom: 5px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: rgb(3, 60, 146);
+    text-align: left;
+}
+
+.inputField{
+    margin-bottom: 20px;
+}
+
+input[type="text"]{
+    padding: 8px;
+    width: 100%;
+    border-radius: 5px;
+    border: 1px solid rgb(3, 60, 146);
+}
+
+.button-div button{
+    margin: 10px;
+    padding: 8px 15px;
+    border: none;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.genarate-btn{
+    background-color: #35f335;
+}
+
+.genarate-btn:hover{
+    background-color:#35f335ab ;
+}
+
+.genarate-btn:disabled {
+    background-color: aliceblue;
+    cursor: not-allowed;
+}
+
+.download-btn{
+    background-color: rgb(231, 54, 54);
+}
+
+.download-btn:hover{
+    background-color:rgba(231, 54, 54, 0.795) ;
+}
